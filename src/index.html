@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CRUSH CORE</title><link rel="icon" href="data:,"><style>/*STYLE*/</style></head>
+<body>
+<header>
+ <h1><svg viewBox="0 0 48 52" fill="currentColor"><path d="M24 0 47 12v28L24 52V36l14-7V15l-18 9v26L1 40V12Z M24 26l9-4v5l-9 5Z"/></svg><em>CRUSH CORE</em></h1>
+ <div id="money">$0</div><div id="rate">+ $0 /s</div>
+ <button id="stage" aria-label="Factory controls" title="Chambers, research and factory controls" aria-haspopup="dialog"><span id="chamberName">The Workshop</span><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 5l2-2 5 5 5-5 2 2-7 7z"/></svg></button>
+ <button id="sound" title="Toggle sound" aria-label="Toggle sound"></button><button id="options" title="Settings" aria-label="Settings"></button>
+</header>
+<main>
+ <section id="viewport">
+ <canvas id="world" aria-label="Destruction chamber. Click or hold to strike. Drag to orbit."></canvas>
+ <div id="overlay">
+  <div id="target"><strong id="material">Aluminum Block</strong><div id="variant"></div><div id="track"><div><i id="fill"></i></div><b id="hp">100%</b></div></div>
+  <div id="prompt">Click or hold <span>SPACE</span> to strike</div>
+  <div id="readout"><span>DPS <b id="dps">0</b></span><span>CRUSHED <b id="crushed">0</b></span><span>COMBO <b id="combo">×0</b></span></div>
+  <button id="cam" aria-label="Camera controls" title="Camera controls"></button>
+  <div id="camera" hidden><button id="resetCam">Reset view <kbd>R</kbd></button><button id="inspect">Inspect <kbd>I</kbd></button><button id="orbit">Auto-orbit <kbd>O</kbd></button><button id="cinema">Watch / Clean <kbd>C</kbd></button><p>V · Next angle in Watch or Clean</p><p>Drag to orbit · Scroll to zoom</p></div>
+  <button id="drive" hidden></button><span id="perf" hidden></span><div id="toast" role="status"></div>
+ </div>
+ <span id="watch"></span><button id="exit">Show interface · Esc</button>
+ <div id="loading">INITIALIZING WORKSHOP</div>
+ </section>
+ <aside>
+  <nav><button class="on">Machines</button><button>Upgrades</button><button>Materials</button><button>Stats</button></nav>
+  <div id="bulk"><button class="on">×1</button><button>×10</button><button>×25</button><button>×100</button><button>MAX</button></div>
+  <div id="list"></div><div id="goal"></div>
+ </aside>
+</main>
+<div id="tip" hidden></div>
+<dialog id="hub" aria-label="Factory controls"></dialog>
+<dialog id="dialog"></dialog>
+<script>/*CODE*/</script></body></html>

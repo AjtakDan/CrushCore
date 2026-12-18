@@ -1,0 +1,24 @@
+{
+  "name": "crushcore",
+  "version": "3.0.0",
+  "description": "CRUSH CORE · Offline 3D workshop",
+  "main": "src/main.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/check.js && node tests/progress.js && node tests/safety.js && node tests/mechanics.js",
+    "build": "node build.js",
+    "balance": "node tests/balance.js",
+    "dev": "node build.js --dev"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/russo-one": "^5.3.1",
+    "break_infinity.js": "^2.2.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.180.0"
+  },
+  "private": true
+}
